@@ -13,6 +13,8 @@
   <meta property="og:image" content="https://raw.githubusercontent.com/omlad30/omlad30.github.io/main/preview.png">
   <meta property="og:url" content="https://omlad30.github.io">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%236366f1'/><stop offset='100%25' stop-color='%23a855f7'/></linearGradient></defs><rect width='100' height='100' rx='28' fill='url(%23g)'/><text x='50' y='65' font-size='44' font-weight='800' fill='white' text-anchor='middle' font-family='sans-serif'>OL</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -113,11 +115,11 @@
               <div class="lbl" style="font-size: 0.65rem;">Top 10/120+</div>
             </a>
             <a href="#certificates" class="stat" aria-label="Certificates">
-              <div class="num">7+</div>
+              <div class="num">9+</div>
               <div class="lbl">Certificates</div>
             </a>
             <a href="#hackathons" class="stat" aria-label="Hackathons">
-              <div class="num">3</div>
+              <div class="num">4</div>
               <div class="lbl">Hackathons</div>
             </a>
           </div>
@@ -260,19 +262,17 @@
       </div>
 
       <div class="proj-grid" id="projGrid">
-        <article class="glass-card proj-card reveal d2">
+        <article class="glass-card proj-card reveal d1">
           <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
             </svg></div>
           <h3 class="proj-name">Civic Issue Reporter & Auto-Allocation System</h3>
-          <p class="proj-desc">Built a full-stack complaint management system for reporting and tracking civic issues.
-            Integrated Gemini AI API to analyze complaint descriptions, categorize them and automatically route them to
-            the relevant authorities. Developed REST APIs and a dashboard for issue tracking and resolution management.
-          </p>
+          <p class="proj-desc">A full-stack complaint management system using Gemini AI to automatically categorize and
+            route civic issues to municipal authorities.</p>
           <div class="proj-tags"><span class="proj-tag">React.js</span><span class="proj-tag">Node.js</span><span
-              class="proj-tag">Express.js</span><span class="proj-tag">MongoDB</span><span
-              class="proj-tag">Firebase</span></div>
+              class="proj-tag">Express.js</span><span class="proj-tag">MongoDB</span><span class="proj-tag">Gemini
+              AI</span></div>
           <div class="proj-foot">
             <a class="proj-link" href="#" target="_blank" rel="noopener">View <svg viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -289,17 +289,38 @@
               <path d="m9 12 2 2 4-4" />
             </svg></div>
           <h3 class="proj-name">AssignmentGuard</h3>
-          <p class="proj-desc">Individually developed a full-stack educational platform deployed on Vercel, streamlining
-            role-based assignment submission and grading workflows. Integrated Google Gemini AI API to analyze text and
-            detect LLM-generated assignments, automating plagiarism checks and speeding up grading. Built a peer-to-peer
-            plagiarism engine using Cosine Similarity and TF-IDF, parsing PDF/DOCX submissions with pdf-parse and
-            mammoth to cross-reference them.</p>
+          <p class="proj-desc">A full-stack academic platform with Gemini AI and TF-IDF/Cosine Similarity for automated
+            plagiarism detection and document analysis.</p>
           <div class="proj-tags"><span class="proj-tag">React.js</span><span class="proj-tag">Node.js</span><span
-              class="proj-tag">Express.js</span><span class="proj-tag">MongoDB</span><span
-              class="proj-tag">Firebase</span><span class="proj-tag">Gemini AI</span></div>
+              class="proj-tag">Express.js</span><span class="proj-tag">MongoDB</span><span class="proj-tag">Gemini
+              AI</span></div>
           <div class="proj-foot">
             <a class="proj-link" href="https://assignmetgurd.vercel.app/" target="_blank" rel="noopener">View <svg
                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <article class="glass-card proj-card reveal d3">
+          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg></div>
+          <h3 class="proj-name">AI Resume Builder</h3>
+          <p class="proj-desc">An ATS-friendly resume builder featuring Groq AI auto-generation, keyword gap scoring,
+            multiple templates, and 1-click PDF export.</p>
+          <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Flask</span><span
+              class="proj-tag">Groq AI</span><span class="proj-tag">ATS Engine</span></div>
+          <div class="proj-foot">
+            <a class="proj-link" href="https://github.com/omlad30/Resume_Builder" target="_blank" rel="noopener">View
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                 stroke-linejoin="round">
                 <path d="M7 17 17 7" />
                 <path d="M7 7h10v10" />
@@ -327,7 +348,7 @@
           </div>
         </article>
 
-        <article class="glass-card proj-card reveal d1">
+        <article class="glass-card proj-card reveal d2">
           <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10" />
@@ -349,7 +370,7 @@
           </div>
         </article>
 
-        <article class="glass-card proj-card reveal d2">
+        <article class="glass-card proj-card reveal d3">
           <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="3" width="18" height="18" rx="2" />
@@ -371,29 +392,7 @@
           </div>
         </article>
 
-        <article class="glass-card proj-card reveal d3">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <path d="M3 9h18" />
-              <path d="M3 15h18" />
-              <path d="M9 3v18" />
-              <path d="M15 3v18" />
-            </svg></div>
-          <h3 class="proj-name">Sortable Table</h3>
-          <p class="proj-desc">An HTML table with client-side sorting — demonstrates data rendering and dynamic column
-            ordering in vanilla JS.</p>
-          <div class="proj-tags"><span class="proj-tag">HTML</span><span class="proj-tag">Sorting</span><span
-              class="proj-tag">Vanilla JS</span></div>
-          <div class="proj-foot">
-            <a class="proj-link" href="https://github.com/omlad30/Table" target="_blank" rel="noopener">View <svg
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round">
-                <path d="M7 17 17 7" />
-                <path d="M7 7h10v10" />
-              </svg></a>
-          </div>
-        </article>
+
 
       </div>
 
@@ -403,7 +402,7 @@
             <path
               d="M12 .5A11.5 11.5 0 0 0 .5 12 11.5 11.5 0 0 0 8.36 23c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z" />
           </svg>
-          See all 23 repositories on GitHub
+          See all 24 repositories on GitHub
         </a>
       </div>
     </div>
@@ -426,8 +425,7 @@
             style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text); text-align: center;">
             My Hackathons</h3>
           <div class="cert-list" id="hackathonGrid">
-            <div class="cert-card glass-card reveal d1" data-title="Hackathons Certification"
-              data-src="images/prabal.pdf">
+            <div class="cert-card glass-card reveal d1" data-title="DYPSEM National Hackathon 2024" data-src="">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(52, 211, 153, 0.15); --icon-color: #34d399;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                   stroke-linejoin="round">
@@ -436,12 +434,11 @@
                 </svg>
               </div>
               <div class="cert-info">
-                <h3 class="cert-name">Hackathons Certification</h3>
-                <div class="cert-issuer">Achievement</div>
-                <p class="cert-description">Participated in 24 hours National level hackathon held at Dr .D.Y.Patil
-                  School of Engineering and Management
-                  (Deemed to be University), Kolhapur in 2024 .</p>
-                <p>Finished in last 10 teams among 120+ teams .</p>
+                <h3 class="cert-name">DYPSEM National Hackathon 2024</h3>
+                <div class="cert-issuer">Achievement &bull; Finalist</div>
+                <p class="cert-description">Participated in 24 hours National level hackathon held at Dr. D.Y. Patil
+                  School of Engineering and Management (Deemed to be University), Kolhapur in 2024.</p>
+                <p>Ranked among the Top 10 finalist teams out of 120+ teams.</p>
               </div>
               <div class="cert-action">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -452,7 +449,7 @@
             </div>
 
 
-            <div class="cert-card glass-card reveal d1" data-title="Hackathons Certification"
+            <div class="cert-card glass-card reveal d2" data-title="Sanjay Ghodawat 40h Hackathon 2024"
               data-src="images/prabal.pdf">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(249, 115, 22, 0.15); --icon-color: #f97316;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -461,10 +458,10 @@
                 </svg>
               </div>
               <div class="cert-info">
-                <h3 class="cert-name">Hackathons Certification</h3>
-                <div class="cert-issuer">Achievement</div>
+                <h3 class="cert-name">Sanjay Ghodawat 40h Hackathon 2024</h3>
+                <div class="cert-issuer">Achievement &bull; Prabal Hackathon</div>
                 <p class="cert-description">Participated in 40 hours National level hackathon held at Sanjay Ghodawat
-                  University, Kolhapur in 2024 .</p>
+                  University, Kolhapur in 2024.</p>
               </div>
               <div class="cert-action">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -474,7 +471,7 @@
               </div>
             </div>
 
-            <div class="cert-card glass-card reveal d1" data-title="Hackathons Certification"
+            <div class="cert-card glass-card reveal d3" data-title="Smart India Hackathon (SIH) College Round"
               data-src="images/prabal.pdf">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(99, 102, 241, 0.15); --icon-color: #6366f1;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -486,12 +483,10 @@
                 </svg>
               </div>
               <div class="cert-info">
-                <h3 class="cert-name">Hackathons Certification</h3>
-                <div class="cert-issuer">Achievement</div>
+                <h3 class="cert-name">Smart India Hackathon (SIH) College Round</h3>
+                <div class="cert-issuer">Achievement &bull; SIH Internal</div>
                 <p class="cert-description">Participated in 8 hours SIH Inter College level hackathon held at
-                  Dr.D.Y.Patil
-                  School of Engineering and Management (DYPSEM).</p>
-                <p>Finished 5th among 40 teams .</p>
+                  Dr. D.Y. Patil School of Engineering and Management (DYPSEM).</p>
               </div>
               <div class="cert-action">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -511,7 +506,30 @@
             My Certificates</h3>
           <div class="cert-list" id="certGrid">
 
-            <div class="cert-card glass-card reveal d1" data-title="Deloitte Certifications"
+            <div class="cert-card glass-card reveal d1" data-title="Java Full Stack Certification"
+              data-src="images/Java.png">
+              <div class="cert-icon-wrap" style="--icon-bg: rgba(16, 185, 129, 0.15); --icon-color: #10b981;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 18l6-6-6-6"></path>
+                  <path d="M8 6l-6 6 6 6"></path>
+                </svg>
+              </div>
+              <div class="cert-info">
+                <h3 class="cert-name">Java Full Stack Certification</h3>
+                <div class="cert-issuer">EduSkills Academy</div>
+                <p class="cert-description">8-week internship credential covering Core & Advanced Java, Spring Boot,
+                  Hibernate, MySQL, and API Rate Simulation.</p>
+              </div>
+              <div class="cert-action">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal d2" data-title="Deloitte Certifications"
               data-src="images/Deloitte.png,images/Deloitte-Cyber.png">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(34, 211, 238, 0.15); --icon-color: #22d3ee;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -524,7 +542,7 @@
               <div class="cert-info">
                 <h3 class="cert-name">Deloitte Certifications</h3>
                 <div class="cert-issuer">Deloitte</div>
-                <p class="cert-description">Data analysis and forensic technologyurity certifications provided by
+                <p class="cert-description">Data analysis and cybersecurity certifications provided by
                   Deloitte.</p>
               </div>
               <div class="cert-action">
@@ -535,7 +553,7 @@
               </div>
             </div>
 
-            <div class="cert-card glass-card reveal d2" data-title="BITS Techno Internship" data-src="">
+            <div class="cert-card glass-card reveal d2" data-title="BITS Techno Internship" data-src="images/BITS.png">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(59, 130, 246, 0.15); --icon-color: #3b82f6;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                   stroke-linejoin="round">
@@ -729,6 +747,14 @@
             </svg>
             Say Hello
           </a>
+          <button type="button" class="btn btn-ghost" id="copyEmailBtn" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copyEmailText">Copy Email</span>
+          </button>
           <a href="https://linkedin.com/in/om-lad-ba0306325" target="_blank" rel="noopener" class="btn btn-ghost">
             <svg viewBox="0 0 24 24" fill="currentColor">
               <path
@@ -997,6 +1023,38 @@
         closeCertModal();
       }
     });
+
+    // Copy Email Quick Action
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyEmailText = document.getElementById('copyEmailText');
+    if (copyEmailBtn && copyEmailText) {
+      copyEmailBtn.addEventListener('click', async () => {
+        const email = 'ladom3003@gmail.com';
+        const originalText = copyEmailText.textContent;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(email);
+          } else {
+            throw new Error('Clipboard API not available');
+          }
+        } catch (err) {
+          const tempInput = document.createElement('input');
+          tempInput.value = email;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand('copy');
+          document.body.removeChild(tempInput);
+        }
+        copyEmailText.textContent = 'Copied! ✓';
+        copyEmailBtn.style.borderColor = 'rgba(52, 211, 153, 0.7)';
+        copyEmailBtn.style.color = '#34d399';
+        setTimeout(() => {
+          copyEmailText.textContent = originalText;
+          copyEmailBtn.style.borderColor = '';
+          copyEmailBtn.style.color = '';
+        }, 2200);
+      });
+    }
   </script>
 </body>
 

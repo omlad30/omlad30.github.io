@@ -1,0 +1,9 @@
+# Windows system files
+desktop.ini
+thumbs.db
+ehthumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
