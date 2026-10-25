@@ -496,6 +496,27 @@
               </div>
             </div>
 
+            <div class="cert-card glass-card reveal d4" data-title="TRIWIZATHON 2026" data-src="">
+              <div class="cert-icon-wrap" style="--icon-bg: rgba(168, 85, 247, 0.15); --icon-color: #a855f7;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div class="cert-info">
+                <h3 class="cert-name">TRIWIZATHON 2026</h3>
+                <div class="cert-issuer">Achievement &bull; Round 2</div>
+                <p class="cert-description">Participated in TRIWIZATHON 2026 hackathon held at Sanjay Ghodawat
+                  University (SGU), Kolhapur.</p>
+              </div>
+              <div class="cert-action">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </div>
+
           </div>
         </div>
 
@@ -863,6 +884,34 @@
     const openCertModal = (title, src) => {
       certModalTitle.textContent = title;
       certModalBody.innerHTML = '';
+
+      if (!src || !src.trim()) {
+        const fallback = document.createElement('div');
+        fallback.style.display = 'flex';
+        fallback.style.flexDirection = 'column';
+        fallback.style.alignItems = 'center';
+        fallback.style.justifyContent = 'center';
+        fallback.style.height = '100%';
+        fallback.style.textAlign = 'center';
+        fallback.style.padding = '3rem 1.5rem';
+        fallback.innerHTML = `
+          <div style="width: 58px; height: 58px; border-radius: 50%; background: rgba(124, 92, 255, 0.15); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; color: var(--accent);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 28px; height: 28px;">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <h4 style="font-family: var(--font-display); font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text);">Certificate Available on Request</h4>
+          <p style="color: var(--text-dim); max-width: 380px; font-size: 0.95rem; line-height: 1.5;">Official certificate documentation or verification is being updated and can be provided upon request.</p>
+        `;
+        certModalBody.appendChild(fallback);
+        certModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        certModal.setAttribute('aria-hidden', 'false');
+        return;
+      }
 
       const sources = src.split(',');
       const isPDF = sources[0].trim().toLowerCase().endsWith('.pdf');
