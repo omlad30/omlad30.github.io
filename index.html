@@ -496,11 +496,13 @@
               </div>
             </div>
 
-            <div class="cert-card glass-card reveal d4" data-title="TRIWIZATHON 2026" data-src="">
+            <div class="cert-card glass-card reveal d4" data-title="TRIWIZATHON 2026" data-src="images/triwizathion.png">
               <div class="cert-icon-wrap" style="--icon-bg: rgba(168, 85, 247, 0.15); --icon-color: #a855f7;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                   stroke-linejoin="round">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
                 </svg>
               </div>
               <div class="cert-info">
@@ -800,7 +802,7 @@
           </svg>
         </a>
         <a class="soc"
-          href="https://www.linkedin.com/in/om-lad-ba0306325?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          href="https://linkedin.com/in/om-lad-ba0306325"
           target="_blank" rel="noopener" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path
@@ -829,9 +831,38 @@
     // Year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Nav scroll style
+    // Nav scroll style & active section highlight
     const nav = document.getElementById('nav');
-    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 30);
+    const navAnchors = Array.from(document.querySelectorAll('#navLinks a[href^="#"]'));
+    const navSections = navAnchors
+      .map(a => ({ link: a, el: document.querySelector(a.getAttribute('href')) }))
+      .filter(item => item.el)
+      .sort((a, b) => (a.el.compareDocumentPosition(b.el) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
+
+    const updateActiveNav = () => {
+      const triggerY = window.innerHeight * 0.35;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      let activeId = '';
+
+      if (atBottom && navSections.length) {
+        activeId = navSections[navSections.length - 1].el.id;
+      } else {
+        for (const { el } of navSections) {
+          if (el.getBoundingClientRect().top <= triggerY) {
+            activeId = el.id;
+          }
+        }
+      }
+
+      navSections.forEach(({ link, el }) => {
+        link.classList.toggle('active', el.id === activeId);
+      });
+    };
+
+    const onScroll = () => {
+      nav.classList.toggle('scrolled', window.scrollY > 30);
+      updateActiveNav();
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
