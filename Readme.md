@@ -17,3 +17,8 @@ A personal portfolio website built with HTML and CSS to showcase my projects, sk
 
 ## Live Preview
 Explore the live site: [https://omlad30.github.io](https://omlad30.github.io)
+hi friend my name is 
+om and i wam
+nt to know
+how my weniste 
+isloking ,
